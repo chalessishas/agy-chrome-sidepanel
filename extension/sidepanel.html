@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>agy</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="status-wrap" id="status-btn" title="点击重新检测">
+        <span id="status-dot" class="dot dot-idle"></span>
+        <span class="title">agy</span>
+        <span id="status-text" class="status-text"></span>
+      </div>
+      <div class="actions">
+        <button id="btn-login" class="text-btn hidden">登录</button>
+        <button id="btn-new" class="icon-btn" title="新对话" aria-label="新对话">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M12 5v14M5 12h14"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div id="offline-bar" class="offline-bar hidden">
+      <span id="offline-msg">未连接到本地桥接（127.0.0.1:4789）</span>
+      <button id="btn-retry" class="text-btn">重试</button>
+    </div>
+
+    <main id="chat" class="chat" aria-live="polite"></main>
+
+    <footer class="composer-wrap">
+      <div class="composer">
+        <textarea id="input" rows="1" placeholder="输入消息…"></textarea>
+        <div class="composer-bottom">
+          <label class="page-toggle" title="发送时附带当前网页内容或选中文字">
+            <input type="checkbox" id="chk-page" checked>
+            <span>附带当前页</span>
+          </label>
+          <button id="btn-send" class="send-btn" title="发送" aria-label="发送">
+            <svg id="icon-send" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 19V5M5 12l7-7 7 7"/>
+            </svg>
+            <svg id="icon-stop" class="hidden" width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+              <rect x="5" y="5" width="14" height="14" rx="2"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Antigravity CLI Side Panel",
+  "version": "0.1.0",
+  "description": "Use your local agy CLI directly from a Chrome Side Panel to summarize pages, explain selections, and chat with page context.",
+  "permissions": [
+    "sidePanel",
+    "activeTab",
+    "scripting",
+    "contextMenus",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:4789/*",
+    "http://localhost:4789/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open Antigravity Side Panel"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}

@@ -1,0 +1,18 @@
+# Local sandbox / test profiles (NEVER commit)
+clean_env/
+_to_delete/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.log
